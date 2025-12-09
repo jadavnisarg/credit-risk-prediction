@@ -1,0 +1,14 @@
+# Ignore Python cache
+__pycache__/
+.ipynb_checkpoints/
+
+# Ignore model files
+models/*.pkl
+models/*.sav
+
+# Ignore large datasets
+data/*.xlsx
+
+# OS junk files
+.DS_Store
+Thumbs.db
